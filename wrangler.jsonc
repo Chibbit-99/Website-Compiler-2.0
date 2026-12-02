@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "single-file-website-compiler",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": ["global_fetch_strictly_public", "nodejs_compat"],
+  "workers_dev": true,
+  // The compiler serializes browser functions into the HTML. They must be self-contained.
+  "keep_names": false,
+  "minify": true
+}

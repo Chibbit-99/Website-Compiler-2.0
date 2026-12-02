@@ -1,0 +1,31 @@
+{
+  "name": "website-compiler",
+  "version": "2.0.0",
+  "description": "Compile public websites into portable offline HTML on Cloudflare Workers",
+  "scripts": {
+    "test": "node --test test/compiler.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "test:worker": "node --test test/worker.test.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "acorn": "8.19.0",
+    "acorn-walk": "8.3.5",
+    "csso": "5.0.5",
+    "ipaddr.js": "2.5.0",
+    "parse-srcset": "1.0.2",
+    "parse5": "8.1.1",
+    "postcss": "8.5.34",
+    "postcss-value-parser": "4.2.0",
+    "terser": "5.51.4"
+  },
+  "devDependencies": {
+    "miniflare": "5.20261129.0-beta",
+    "wrangler": "4.170.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
